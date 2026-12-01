@@ -1,9 +1,6 @@
 name: Scheduler database check
 
 on:
-  schedule:
-    # Three small reads daily, away from the busy start of the hour (UTC).
-    - cron: '23 2,10,18 * * *'
   workflow_dispatch:
 
 permissions:
