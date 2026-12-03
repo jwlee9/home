@@ -1,7 +1,7 @@
 const {test}=require('node:test');
 const assert=require('node:assert/strict');
-const tz=require('../static/schedule/time-zones.js');
-const theme=require('../static/schedule/theme.js');
+const tz=require('../static/scheduler/time-zones.js');
+const theme=require('../static/scheduler/theme.js');
 const event=(extra={})=>({dates:['2026-09-21'],start_time:'10:00',end_time:'12:00',slot_minutes:30,timezone:'Asia/Seoul',...extra});
 test('Seoul to New York moves to previous date without changing keys',()=>{
   const grid=tz.project(event(),'America/New_York');

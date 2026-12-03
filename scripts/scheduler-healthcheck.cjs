@@ -13,7 +13,7 @@ function isExpectedResponse(status, body) {
 
 async function main() {
   const context = {window: {}};
-  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../static/schedule/config.js'), 'utf8'), context);
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, '../static/scheduler/config.js'), 'utf8'), context);
   const {supabaseUrl, supabaseAnonKey} = context.window.SCHEDULER_CONFIG;
   if (!supabaseAnonKey.startsWith('sb_publishable_')) throw new Error('Expected a public publishable key. Do not use a private key.');
   const url = new URL(supabaseUrl);

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const context = {window:{}};
-vm.runInNewContext(fs.readFileSync(`${__dirname}/../static/schedule/validation.js`,'utf8'),context);
+vm.runInNewContext(fs.readFileSync(`${__dirname}/../static/scheduler/validation.js`,'utf8'),context);
 const {validDate,validateSchedule} = context.window.schedulerValidation;
 const fixture = () => ({event:{id:'fixture',slug:'fixture',title:'Rehearsal',dates:['2026-09-21'],start_time:'10:00:00',end_time:'12:00:00',slot_minutes:30,timezone:'Asia/Seoul'},responses:[{display_name:'Alice',availability:['2026-09-21T10:00']}]});
 test('canonical dates and leap days',()=>{

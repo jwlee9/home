@@ -1,6 +1,6 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
-const scheduleExport = require('../static/schedule/export.js');
+const scheduleExport = require('../static/scheduler/export.js');
 
 test('exports saved schedules without credentials or response identifiers', () => {
   const event = {

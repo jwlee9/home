@@ -18,7 +18,7 @@
       || ![15,30,60].includes(event.slot_minutes)
       || !Number.isFinite(minutes(event.start_time)) || !Number.isFinite(minutes(event.end_time))
       || minutes(event.start_time) >= minutes(event.end_time)
-      || typeof event.timezone !== 'string' || !/^[A-Za-z0-9_+/-]+$/.test(event.timezone)) throw new Error('Invalid schedule data. Please contact the organizer.');
+      || typeof event.timezone !== 'string' || !/^[A-Za-z0-9_+/-]+$/.test(event.timezone)) throw new Error('Invalid event data. Please contact the organizer.');
     try { new Intl.DateTimeFormat('en', {timeZone:event.timezone}); } catch { throw new Error('Invalid time zone.'); }
     if (event.confirmed_date && (!event.dates.includes(event.confirmed_date)
       || !Number.isFinite(minutes(event.confirmed_start_time)) || !Number.isFinite(minutes(event.confirmed_end_time))

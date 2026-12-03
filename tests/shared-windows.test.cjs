@@ -1,5 +1,5 @@
 const assert = require('node:assert/strict');
-const find = require('../static/schedule/shared-windows.js');
+const find = require('../static/scheduler/shared-windows.js');
 const dates = ['2026-09-21','2026-09-22','2026-09-23'];
 const event = {dates, start_time:'10:00', end_time:'14:00', slot_minutes:30};
 const keys = (date, times) => times.map(time => `${date}T${time}`);

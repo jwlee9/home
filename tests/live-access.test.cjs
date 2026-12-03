@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const context = {window:{}};
-vm.runInNewContext(fs.readFileSync(`${__dirname}/../static/schedule/config.js`,'utf8'),context);
+vm.runInNewContext(fs.readFileSync(`${__dirname}/../static/scheduler/config.js`,'utf8'),context);
 const config = context.window.SCHEDULER_CONFIG;
 test('only a public Supabase key is shipped',()=>{
   const key=config.supabaseAnonKey;

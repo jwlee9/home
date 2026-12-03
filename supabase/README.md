@@ -6,7 +6,7 @@ The production scheduler uses Supabase RPCs. GitHub Pages hosts only the static 
 
 1. Run `schema.sql` in the project's SQL Editor. It upgrades existing tables in a transaction; existing schedules, links, passwords and tokens remain intact. Requires pgcrypto in Supabase's `extensions` schema.
 2. Run `security-tests.sql`. Its fixture schedules and responses are rolled back. A failed assertion aborts the transaction; do not deploy until resolved.
-3. Configure `static/schedule/config.js` with the project URL and **publishable/anon key only**, never a secret/service-role key. Update the `connect-src` origin in `static/schedule/index.html` if changing projects.
+3. Configure `static/scheduler/config.js` with the project URL and **publishable/anon key only**, never a secret/service-role key. Update the `connect-src` origin in `static/scheduler/index.html` if changing projects.
 4. Run `node --test tests/*.test.cjs`, then `SCHEDULER_LIVE_TESTS=1 node --test tests/live-access.test.cjs` for non-persistent API checks.
 5. Build with Hugo, preview, then push. GitHub Actions runs the JS tests before publishing.
 
