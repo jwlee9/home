@@ -54,7 +54,7 @@
       <section id="schedule-view" class="schedule-view is-hidden">
         <header class="event-header">
           <div><p id="event-meta" class="event-meta"></p><h1 id="event-name"></h1></div>
-          <div class="event-actions">
+          <div class="event-actions is-hidden" id="event-actions">
             <button class="button button-quiet" id="copy-link" type="button" data-i18n="copyLink">Copy link</button>
             <button class="button button-quiet is-hidden" id="copy-organizer-link" type="button" data-i18n="copyOrganizerLink">Copy organizer link</button>
             <button class="button button-quiet" id="new-schedule" type="button" data-i18n="new">New</button>
@@ -102,8 +102,7 @@
         <section class="identity" aria-labelledby="name-label">
           <label id="name-label" class="field" for="participant-name"><span data-i18n="yourName">Your name</span><input id="participant-name" maxlength="60" data-i18n-placeholder="namePlaceholder" placeholder="Enter your name"></label>
           <label class="field password-field" for="participant-password"><span data-i18n="passwordOptional">Password (optional)</span><input id="participant-password" type="password" maxlength="72" autocomplete="current-password"></label>
-          <button class="button button-primary" id="save-name" type="button" data-i18n="startMarking">Start marking times</button>
-          <p class="password-hint" data-i18n="passwordHint">Set one if you want to edit from another device.</p>
+          <button class="button button-primary" id="save-name" type="button" data-i18n="startMarking">시간 입력하기!</button>
           <p id="identity-status" class="field-note" aria-live="polite"></p>
         </section>
 
@@ -156,7 +155,7 @@
     <script src="theme.js"></script>
     <script src="export.js"></script>
     <script src="zone-picker.js"></script>
-    <script src="schedule.js?v=20261112-2"></script>
+    <script src="schedule.js?v=20261203-1"></script>
     <script src="date-picker.js"></script>
   </body>
 </html>

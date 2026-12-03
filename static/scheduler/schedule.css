@@ -121,7 +121,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .button-quiet { min-height: 34px; padding: 7px 10px; font-size: 12px; }
 .identity { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr) auto; align-items: end; gap: 10px 14px; padding: 24px 0; border-bottom: 1px solid var(--line); }
 .identity .button { min-height: 44px; }
-.identity .password-hint { grid-column: 2; margin: 0; color: var(--muted); font-size: 11px; }
 .identity .field-note { grid-column: 1 / -1; margin: 0; }
 .identity input:disabled { background: var(--wash); }
 .availability-panel { position: relative; padding-top: 24px; }
@@ -308,7 +307,6 @@ html[data-input="keyboard"] *,html[data-input="keyboard"] *::before { animation:
   .event-header h1 { font-size: 23px; }
   .event-actions { justify-content: flex-start; max-width: 100%; margin-top: 16px; }
   .identity { gap: 10px; padding: 20px 0; }
-  .identity .password-hint { grid-column: 1 / -1; }
   .availability-panel { padding-top: 20px; }
   .people-filter { flex-wrap:nowrap; overflow-x:auto; margin-inline:-4px; padding-inline:4px; scrollbar-width:none; }
   .people-filter::-webkit-scrollbar { display:none; }
